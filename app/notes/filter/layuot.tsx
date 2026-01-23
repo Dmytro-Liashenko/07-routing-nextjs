@@ -1,16 +1,16 @@
-import css from './layout.module.css';
+import css from './layoutNotes.module.css';
 
 export default function FilterLayout({
     sidebar,
-    content,
+    children,
     }: {
     sidebar: React.ReactNode;
-    content: React.ReactNode;
+    children: React.ReactNode;
     }) {
     return (
         <div className={css.container}>
         <aside className={css.sidebar}>{sidebar}</aside>
-        <main className={css.content}>{content}</main>
+        <main className={css.content}>{children}</main>
         </div>
     );
 }
