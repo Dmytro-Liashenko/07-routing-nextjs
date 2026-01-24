@@ -1,5 +1,5 @@
 
-import css from "./LayoutNotes.module.css";
+import css from "./LayoutNotesFilter.module.css";
 
 export default function FilterLayout({
     sidebar,
