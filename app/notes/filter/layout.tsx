@@ -1,16 +1,20 @@
-import css from './layoutNotes.module.css';
+
+import css from "./LayoutNotes.module.css";
 
 export default function FilterLayout({
     sidebar,
     children,
+    modal,
     }: {
     sidebar: React.ReactNode;
     children: React.ReactNode;
+    modal?: React.ReactNode
     }) {
     return (
-        <div className={css.container}>
+        <section className={css.container}>
         <aside className={css.sidebar}>{sidebar}</aside>
-        <main className={css.content}>{children}</main>
-        </div>
+        <div className={css.notesWrapper}>{children}</div>
+        {modal}
+        </section>
     );
 }
