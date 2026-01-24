@@ -1,6 +1,6 @@
 import {dehydrate, HydrationBoundary, QueryClient} from "@tanstack/react-query"
 import {fetchNoteById} from "@lib/api"
-import NotePreviewModal from "./NotePreviewModal"
+import NotePreviewModal from "./NotePreview.client"
 
 type PageProps = {
     params: Promise<{id: string}>

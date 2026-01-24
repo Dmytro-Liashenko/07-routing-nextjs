@@ -2,7 +2,7 @@ import { dehydrate ,HydrationBoundary, QueryClient } from "@tanstack/react-query
 import {fetchNotes} from "lib/api"
 
 import { NoteTag } from "@/types/note";
-import FilteredNotesClient from "./FilteredNotes.client";
+import FilteredNotesClient from "./Notes.client";
 
 type PageProps = {
     params: Promise<{ slug: string[] }>;
